@@ -2,15 +2,16 @@ Welcome to the WiiElephant wiki!
 
 # Hardware
 
-## Bluetooth adapter
-Belking FT8016
+## Raspberry Pi
+We are using a Raspberry Pi Model B, although almost any model of Raspberry Pi should work. We installed the latest version of the _Raspbian_ operating system, _Jessie_ `2016-03-18`, on to a memory (SD) card with 8 GB data capacity.
 
-## Wi-fi adapter
-A USB wi-fi adapter, 150Mbps Wireless N Nano USB Adapter
-TP-LINK TL-WN725N
+## Bluetooth adapter
+We connected a mini USB Bluetooth adapter, Belkin F8T016, to the Raspberry Pi.
+
+## Wi-Fi adapter
+The Raspberry Pi needs a network connection in order to provide access to the Wii Balance Board weight readings. The connection can be wired (Ethernet) or wireless (Wi-Fi). We connected a USB Wi-Fi adapter, TP-LINK TL-WN725N, to the Raspberry Pi and connected to the network from the Raspberry Pi desktop.
 
 # Software
-Installed Raspbian Jessie `2016-03-18`, the Raspberry Pi's operating system, on an 8GB memory (SD) card.
 
 Connected the Raspberry Pi to a network using an Ethernet cable. If no monitor or keyboard are connected the Internet Protocol (IP) address can be discovered with `avahi-browse` or `nmap`.
 
