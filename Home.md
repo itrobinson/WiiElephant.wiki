@@ -5,6 +5,8 @@ Welcome to the WiiElephant wiki!
 ## Raspberry Pi
 We are using a Raspberry Pi Model B, although almost any model of Raspberry Pi should work. We installed the latest version of the _Raspbian_ operating system, _Jessie_ `2016-03-18`, on to a memory (SD) card with 8 GB data capacity.
 
+After installing Raspbian, run `sudo raspi-config` and expand the filesystem to allow full use of the memory card's space.
+
 ## Bluetooth adapter
 We connected a mini USB Bluetooth adapter, Belkin F8T016, to the Raspberry Pi.
 
