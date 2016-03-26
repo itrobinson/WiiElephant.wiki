@@ -15,6 +15,8 @@ The Raspberry Pi needs a network connection in order to provide access to the Wi
 
 # Software
 
+[these instructions](https://github.com/aelveborn/Wii-Scale/wiki/Guide:-How-to-install-Wii-Scale-on-Raspberry-Pi)
+
 Connected the Raspberry Pi to a network using an Ethernet cable. If no monitor or keyboard are connected the Internet Protocol (IP) address can be discovered with `avahi-browse` or `nmap`.
 
 Used `hcitool` to test the Bluetooth.
