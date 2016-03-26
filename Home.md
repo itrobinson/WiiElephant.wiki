@@ -18,3 +18,9 @@ Connected the Raspberry Pi to a network using an Ethernet cable. If no monitor o
 Used `hcitool` to test the Bluetooth.
 
 Node was already installed on the Raspberry Pi, but `npm`, the Node.js package manager was not installed. Installed it with `sudo apt-get install npm`.
+
+Running `sudo python bind-setup.py` produced the error message:
+
+`Cannot find bluez 'bluez-test-device', 'bluez-simple-agent' or 'bluez-test-input' scripts`
+
+Installed *bluez* with `sudo apt-get install bluez` and `sudo apt-get install bluez-tools`.
