@@ -25,4 +25,4 @@ Running `sudo python bind-setup.py` produced the error message:
 
 `Cannot find bluez 'bluez-test-device', 'bluez-simple-agent' or 'bluez-test-input' scripts`
 
-Installed *bluez* with `sudo apt-get install bluez` and `sudo apt-get install bluez-tools`.
+Installed *bluez* with: `sudo apt-get install bluez bluez-tools bluez-test-scripts`
